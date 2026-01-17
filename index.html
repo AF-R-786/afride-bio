@@ -1,136 +1,235 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Afride Mals | Biography</title>
+<title>AFRIDE MALS | CYBER ID</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Segoe UI, sans-serif;
+:root{
+ --neon:#00ff41;
+ --bg:#000;
+ --card:#050505;
+ --soft:#9cffb1;
 }
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
-    color:#fff;
-    line-height:1.6;
+ background:var(--bg);
+ color:#fff;
+ font-family:'Courier New',monospace;
+ padding:15px;
 }
-header{
-    text-align:center;
-    padding:60px 20px;
+
+/* MATRIX BG */
+canvas{
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ opacity:.25;
 }
-.profile img{
-    width:140px;
-    height:140px;
-    border-radius:50%;
-    border:4px solid #00ffd5;
-    object-fit:cover;
+
+/* CONTAINER */
+.container{max-width:430px;margin:auto}
+
+/* HEADER */
+.header{
+ border:2px solid var(--neon);
+ border-radius:12px;
+ padding:20px;
+ text-align:center;
+ box-shadow:0 0 20px var(--neon);
+ background:rgba(0,20,0,.4);
 }
-h1{
-    font-size:2.5rem;
-    margin-top:15px;
+.header h1{
+ color:var(--neon);
+ letter-spacing:2px;
+ text-shadow:0 0 10px var(--neon);
 }
-.tagline{
-    color:#00ffd5;
-    margin-top:8px;
+.header p{
+ font-size:11px;
+ letter-spacing:3px;
+ color:#ccc;
 }
-section{
-    max-width:900px;
-    margin:40px auto;
-    padding:25px;
-    background:rgba(255,255,255,0.08);
-    border-radius:12px;
+
+/* SECTION TITLE */
+.section-title{
+ color:var(--neon);
+ margin:22px 0 10px;
+ font-size:13px;
+ display:flex;
+ gap:8px;
+ align-items:center;
+ text-transform:uppercase;
 }
-h2{
-    color:#00ffd5;
-    margin-bottom:15px;
+
+/* CARD */
+.card{
+ background:var(--card);
+ border:1px solid rgba(0,255,65,.2);
+ padding:12px;
+ border-radius:8px;
+ font-size:12px;
+ line-height:1.6;
 }
-.skills ul{
-    list-style:none;
+
+/* GRID */
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:10px;
 }
-.skills li{
-    padding:8px 0;
+.grid .card{
+ text-align:center;
+ font-size:11px;
 }
+.grid i{
+ color:var(--neon);
+ margin-bottom:5px;
+ font-size:16px;
+}
+
+/* TERMINAL */
+.terminal{
+ background:#020202;
+ border:1px solid #222;
+ padding:10px;
+ border-radius:8px;
+ color:var(--neon);
+ font-size:11px;
+ height:110px;
+ overflow:hidden;
+ box-shadow:inset 0 0 10px #000;
+}
+
+/* CONTACT */
 .links{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
+ display:flex;
+ flex-direction:column;
+ gap:10px;
 }
-.links a{
-    text-decoration:none;
-    background:#00ffd5;
-    color:#000;
-    padding:8px 14px;
-    border-radius:20px;
-    font-weight:bold;
-    transition:.3s;
+.btn{
+ text-decoration:none;
+ color:var(--neon);
+ border:1px solid var(--neon);
+ padding:10px;
+ border-radius:5px;
+ display:flex;
+ gap:10px;
+ align-items:center;
+ justify-content:center;
+ transition:.3s;
+ font-size:12px;
 }
-.links a:hover{
-    background:#fff;
+.btn:hover{
+ background:var(--neon);
+ color:#000;
+ box-shadow:0 0 15px var(--neon);
 }
-.phone{
-    margin-top:15px;
-}
-footer{
-    text-align:center;
-    padding:20px;
-    opacity:.8;
-}
-@media(max-width:600px){
-    h1{font-size:2rem;}
+
+/* FOOTER */
+.footer{
+ text-align:center;
+ margin-top:20px;
+ font-size:10px;
+ color:#444;
 }
 </style>
 </head>
 
 <body>
 
-<header>
-    <div class="profile">
-        <!-- profile.jpg পরে বসাবে -->
-        <img src="profile.jpg" alt="Profile">
-    </div>
-    <h1>Afride Mals</h1>
-    <p class="tagline">Student • Anime Lover • Gamer • Trader • Web Learner</p>
-</header>
+<canvas id="matrix"></canvas>
 
-<section>
-<h2>About Me</h2>
-<p>
-I am a student who loves anime and gaming. I am a Mobile Legends player 
-(UID: 1705850870 - 18229). I have been trading since 2023 and I am interested 
-in web learning. Python programming is my favorite and I enjoy learning new technologies.
-</p>
-</section>
+<div class="container">
 
-<section class="skills">
-<h2>Interests & Skills</h2>
-<ul>
-    <li>🎮 Gamer (Mobile Legends)</li>
-    <li>🐍 Python Programming</li>
-    <li>💹 Trading (Since 2023)</li>
-    <li>🌐 Web Learning</li>
-    <li>🎌 Anime Lover</li>
-</ul>
-</section>
-
-<section>
-<h2>Contact & Social</h2>
-<div class="links">
-    <a href="mailto:aafride941@gmail.com">Gmail</a>
-    <a href="https://www.facebook.com/share/16Jky9nMpE/" target="_blank">Facebook</a>
-    <a href="https://www.tiktok.com/@rabida4t9" target="_blank">TikTok</a>
-    <a href="https://x.com/Afride7867" target="_blank">Twitter</a>
-    <a href="https://t.me/afride420" target="_blank">Telegram</a>
-    <a href="https://github.com/AF-R-786" target="_blank">GitHub</a>
+<!-- HEADER -->
+<div class="header">
+ <p>-</p>
+ <h1>AFRIDE MALS</h1>
+ <p>GAMER • ANIME LOVER • TRADER </p>
 </div>
-<p class="phone">📱 WhatsApp: 01939498876</p>
-</section>
 
-<footer>
-© 2026 Afride Mals | All Rights Reserved
-</footer>
+<!-- BIOGRAPHY -->
+<div class="section-title"><i class="fa-solid fa-user"></i> BIOGRAPHY</div>
+<div class="card">
+আমি Afride Mals। আমি Duaripara Government College-এর একজন স্টুডেন্ট।  
+আমি একজন এনিমে লাভার 🎌 এবং গেমার 🎮।  
+আমার প্রধান গেম হলো <b>Mobile Legends</b> (UID: <b>1705850870</b>)।  
+
+আমি <b>2023 সাল থেকে Trading</b> এর সাথে যুক্ত এবং বর্তমানে Web Development শেখার প্রতি আগ্রহী।  
+Python Programming আমার পছন্দের ভাষা এবং আমি ধীরে ধীরে নিজেকে একজন দক্ষ টেক-ভিত্তিক ক্রিয়েটর হিসেবে গড়ে তুলছি।
+</div>
+
+<!-- QUICK INFO -->
+<div class="section-title"><i class="fa-solid fa-microchip"></i> QUICK INFO</div>
+<div class="grid">
+ <div class="card"><i class="fa-solid fa-gamepad"></i><div>Mobile Legends</div></div>
+ <div class="card"><i class="fa-solid fa-dragon"></i><div>Anime Lover</div></div>
+ <div class="card"><i class="fa-solid fa-chart-line"></i><div>Trader (2023)</div></div>
+ <div class="card"><i class="fa-solid fa-code"></i><div>Python & Web</div></div>
+</div>
+
+<!-- TERMINAL -->
+<div class="section-title"><i class="fa-solid fa-terminal"></i> LIVE TERMINAL</div>
+<div class="terminal" id="terminal"></div>
+
+<!-- CONTACT -->
+<div class="section-title"><i class="fa-solid fa-link"></i> CONTACT</div>
+<div class="links">
+ <a class="btn" href="mailto:aafride941@gmail.com"><i class="fa-solid fa-envelope"></i> aafride941@gmail.com</a>
+ <a class="btn" href="https://facebook.com/share/16Jky9nMpE/" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+ <a class="btn" href="https://www.tiktok.com/@rabida4t9" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a>
+ <a class="btn" href="https://x.com/Afride7867" target="_blank"><i class="fab fa-x-twitter"></i> Twitter (X)</a>
+ <a class="btn" href="https://t.me/afride420" target="_blank"><i class="fab fa-telegram"></i> Telegram</a>
+ <a class="btn" href="https://wa.me/8801939498876" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+ <a class="btn" href="https://github.com/AF-R-786" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+</div>
+
+<div class="footer">
+ SECURITY OVERRIDE © 2026 • AFRIDE MALS
+</div>
+
+</div>
+
+<script>
+/* TERMINAL LOG */
+const term=document.getElementById("terminal");
+const logs=[
+ "> Initializing cyber identity...",
+ "> Loading gaming profile...",
+ "> Trading module active (2023)",
+ "> Python environment ready",
+ "> Web learning: in progress",
+ "> Status: ONLINE ✔"
+];
+let i=0;
+setInterval(()=>{
+ term.innerHTML+=logs[i]+"<br>";
+ term.scrollTop=term.scrollHeight;
+ i=(i+1)%logs.length;
+},1200);
+
+/* MATRIX */
+const c=document.getElementById("matrix"),ctx=c.getContext("2d");
+function resize(){c.width=innerWidth;c.height=innerHeight}
+resize();addEventListener("resize",resize);
+const chars="AFRIDE01";
+const drops=Array(Math.floor(c.width/15)).fill(1);
+setInterval(()=>{
+ ctx.fillStyle="rgba(0,0,0,0.05)";
+ ctx.fillRect(0,0,c.width,c.height);
+ ctx.fillStyle="#0f0";
+ ctx.font="15px monospace";
+ drops.forEach((y,x)=>{
+  const t=chars[Math.floor(Math.random()*chars.length)];
+  ctx.fillText(t,x*15,y*15);
+  if(y*15>c.height&&Math.random()>0.975)drops[x]=0;
+  drops[x]++;
+ });
+},50);
+</script>
 
 </body>
 </html>
